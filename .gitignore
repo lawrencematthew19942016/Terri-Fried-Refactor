@@ -45,3 +45,7 @@
 *.iso
 xbox\source\shaders\sprite-frag.inl
 xbox\source\shaders\guideline-frag.inl
+
+#.vscode files
+.vscode
+windows/raylib/Makefile
