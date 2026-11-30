@@ -10,21 +10,21 @@ const int screenHeight = 450;
 
 Player::Player(double x, double y, int width, int height)
 {
-	this->x = x;
-	this->y = y;
+    this->x = x;
+    this->y = y;
     this->width = width;
-	this->height = height;
+    this->height = height;
     onPlatform = false;
 }
 
 double Player::getX()
 {
-	return x;
+    return x;
 }
 
 double Player::getY()
 {
-	return y;
+    return y;
 }
 
 void Player::setX(int x)
@@ -78,7 +78,8 @@ void Player::updatePosition()
     if (!isOnGround())
     {
         velocity.y += gravity;
-    } else 
+    }
+    else
     {
         velocity = (Vector2){0, 0};
     }
@@ -91,4 +92,3 @@ void Player::updatePosition()
         velocity.x *= -1;
     }
 }
-

@@ -7,18 +7,20 @@ Platform::Platform(int index)
 {
     width = 100;
     height = 32;
-    x = rand()% 660 + 20;
+
+    x = rand() % 660 + 20;
     y = 0 - height - (index * 100);
-    int coinInt = rand()% 4;
+    int coinInt = rand() % 4;
     if (coinInt == 0 || index == 0)
     {
         hasCoin = false;
-    } else {
+    }
+    else
+    {
         hasCoin = true;
     }
-    coinX = x + width/2 - 24/2;
-    coinY = y - 24 - 5;
-    
+    coinX = static_cast<int>(x + width / 2 - 24 / 2);
+    coinY = static_cast<int>(y - 24 - 5);
 }
 
 double Platform::getX()
@@ -60,18 +62,20 @@ int Platform::getCoinY()
 
 void Platform::updatePosition()
 {
-    y+=1;
-    coinX = x + width/2 - 24/2;
+    y += 1;
+    coinX = x + width / 2 - 24 / 2;
     coinY = y - 24 - 5;
     if (y > screenHeight)
     {
-        x = rand()% 660 + 20;
+        x = rand() % 660 + 20;
         y = 0 - height;
-        int coinInt = rand()% 4;
+        int coinInt = rand() % 4;
         if (coinInt == 0)
         {
             hasCoin = false;
-        } else {
+        }
+        else
+        {
             hasCoin = true;
         }
     }
